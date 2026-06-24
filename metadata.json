@@ -1,0 +1,6 @@
+{
+  "name": "Spanish Imperative Trainer",
+  "description": "An interactive practice tool for Spanish imperative commands with two distinct conjugation exercises, pronunciation, and dynamic rule-sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

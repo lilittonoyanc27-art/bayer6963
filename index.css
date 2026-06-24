@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Arial", "Helvetica", sans-serif;
+  --font-serif: "Arial", "Helvetica", sans-serif;
+  --font-mono: "Arial", "Helvetica", sans-serif;
+  
+  --color-bento-slate-50: #f0f9ff;
+  --color-bento-slate-100: #e0f2fe;
+  --color-bento-slate-200: #bae6fd;
+  --color-bento-slate-300: #7dd3fc;
+  --color-bento-slate-400: #38bdf8;
+  --color-bento-slate-500: #0ea5e9;
+  --color-bento-slate-600: #0284c7;
+  --color-bento-slate-700: #0369a1;
+  --color-bento-slate-800: #075985;
+  --color-bento-slate-900: #0c4a6e;
+  
+  --color-indigo-50: #fef9c3;
+  --color-indigo-100: #fef08a;
+  --color-indigo-200: #fde047;
+  --color-indigo-600: #eab308;
+  --color-indigo-700: #ca8a04;
+  --color-indigo-800: #a16207;
+  --color-indigo-950: #713f12;
+}
+
+/* Custom fine-grained layout adjustments */
+body {
+  background: linear-gradient(135deg, #e0f2fe 0%, #ffffff 50%, #fef3c7 100%) no-repeat fixed;
+  color: #0c4a6e;
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(14, 165, 233, 0.15);
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(14, 165, 233, 0.3);
+}
